@@ -3,6 +3,7 @@ Other Mustache implementations:
 * "mustache.js":http://github.com/janl/mustache.js (JavaScript)
 * "Pystache":http://github.com/defunkt/pystache (Python)
 * "mustache.erl":http://github.com/mojombo/mustache.erl (Erlang)
+* "mustache.php":http://github.com/bobthecow/mustache.php (PHP)
 * "mustache.go":http://github.com/hoisie/mustache.go/ (Go)
 *  "Hige":http://github.com/nrk/hige (Lua)
 * "mojo":http://github.com/visionmedia/mojo (JavaScript)
