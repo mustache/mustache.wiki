@@ -12,6 +12,7 @@ Other Mustache implementations:
 * "Mustang":http://github.com/joshthecoder/mustang (ooc)
 * "plustache":http://github.com/mrtazz/plustache (C++)
 * "mustache.as":http://github.com/hyakugei/mustache.as (ActionScript)
+* "mustache.java":http://github.com/spullara/mustache.java (Java)
 
 Mustache editor support:
 
