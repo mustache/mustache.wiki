@@ -7,5 +7,6 @@ Other Mustache implementations:
 *  "Hige":http://github.com/nrk/hige (Lua)
 * "mojo":http://github.com/visionmedia/mojo (JavaScript)
 * "Mu":http://github.com/raycmorgan/Mu (node.js)
+* "Mustang":http://github.com/joshthecoder/mustang (ooc)
 
 Theme song: "Mustache Feeling":http://www.youtube.com/watch?v=EZWXRIlAl9w
