@@ -1,1 +1,5 @@
-Welcome to the rtemplate wiki!
+Other Mustache implementations:
+
+* "Mustache.js":http://github.com/janl/mustache.js (JavaScript)
+* "Pystache":http://github.com/defunkt/pystache (Python)
+*  "Hige":http://github.com/nrk/hige (Lua)
