@@ -6,3 +6,4 @@ Other Mustache implementations:
 * "Pystache":http://github.com/defunkt/pystache (Python)
 *  "Hige":http://github.com/nrk/hige (Lua)
 * "mojo":http://github.com/visionmedia/mojo (JavaScript)
+* "Mu":http://github.com/raycmorgan/Mu (node.js)
