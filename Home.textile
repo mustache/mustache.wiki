@@ -13,8 +13,3 @@ Other Mustache implementations:
 * "plustache":http://github.com/mrtazz/plustache (C++)
 * "mustache.as":http://github.com/hyakugei/mustache.as (ActionScript)
 * "mustache.java":http://github.com/spullara/mustache.java (Java)
-
-Mustache editor support:
-
-* "kate":http://github.com/20after4/Mustache-Highlighting (KDE Advanced Text Editor)
-* "Mustache.mode":http://github.com/bobthecow/Mustache.mode (Coda and SubEthaEdit)
