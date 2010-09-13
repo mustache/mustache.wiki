@@ -11,5 +11,4 @@ Other Mustache implementations:
 * "Mu":http://github.com/raycmorgan/Mu (node.js)
 * "Mustang":http://github.com/joshthecoder/mustang (ooc)
 * "plustache":http://github.com/mrtazz/plustache (C++)
-
-Theme song: "Mustache Feeling":http://www.youtube.com/watch?v=EZWXRIlAl9w
+* "mustache.as":http://github.com/hyakugei/mustache.as (ActionScript)
