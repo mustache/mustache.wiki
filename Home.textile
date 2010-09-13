@@ -4,11 +4,11 @@ Other Mustache implementations:
 * "Pystache":http://github.com/defunkt/pystache (Python)
 * "mustache.erl":http://github.com/mojombo/mustache.erl (Erlang)
 * "mustache.php":http://github.com/bobthecow/mustache.php (PHP)
+* "Template::Mustache":http://github.com/pvande/Template-Mustache (Perl)
 * "mustache.go":http://github.com/hoisie/mustache.go/ (Go)
 *  "Hige":http://github.com/nrk/hige (Lua)
 * "mojo":http://github.com/visionmedia/mojo (JavaScript)
 * "Mu":http://github.com/raycmorgan/Mu (node.js)
 * "Mustang":http://github.com/joshthecoder/mustang (ooc)
-* "Template::Mustache":http://github.com/pvande/Template-Mustache (Perl)
 
 Theme song: "Mustache Feeling":http://www.youtube.com/watch?v=EZWXRIlAl9w
