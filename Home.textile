@@ -9,5 +9,6 @@ Other Mustache implementations:
 * "mojo":http://github.com/visionmedia/mojo (JavaScript)
 * "Mu":http://github.com/raycmorgan/Mu (node.js)
 * "Mustang":http://github.com/joshthecoder/mustang (ooc)
+* "Template::Mustache":http://github.com/pvande/Template-Mustache (Perl)
 
 Theme song: "Mustache Feeling":http://www.youtube.com/watch?v=EZWXRIlAl9w
