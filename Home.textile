@@ -16,3 +16,4 @@ Other Mustache implementations:
 Mustache editor support:
 
 * "kate":http://github.com/20after4/Mustache-Highlighting (KDE Advanced Text Editor)
+* "Mustache.mode":http://github.com/bobthecow/Mustache.mode (Coda and SubEthaEdit)
