@@ -13,6 +13,7 @@ Other Mustache implementations:
 * "plustache":http://github.com/mrtazz/plustache (C++)
 * "mustache.as":http://github.com/hyakugei/mustache.as (ActionScript)
 * "mustache.java":http://github.com/spullara/mustache.java (Java)
+* "jmustache":http://github.com/samskivert/jmustache (Android)
 * "Mustache.cfc":http://github.com/pmcelhaney/Mustache.cfc (ColdFusion)
 * "Scalata":http://github.com/scalate/scalate (Scala)
 * "mustache":http://github.com/vspy/mustache (Fantom)
