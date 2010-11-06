@@ -17,3 +17,4 @@ Other Mustache implementations:
 * "Mustache.cfc":http://github.com/pmcelhaney/Mustache.cfc (ColdFusion)
 * "Scalata":http://github.com/scalate/scalate (Scala)
 * "mustache":http://github.com/vspy/mustache (Fantom)
+* "Nustache":https://github.com/jdiamond/Nustache (.NET)
