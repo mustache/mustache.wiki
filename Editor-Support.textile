@@ -1,5 +1,5 @@
 * "TextMate":http://gist.github.com/323624
-* "Vim":http://gist.github.com/323622
+* "Vim":https://github.com/juvenn/mustache.vim
 * "Emacs":http://gist.github.com/323619
 * "Coda and SubEthaEdit":http://github.com/bobthecow/Mustache.mode
 * "Kate":http://github.com/20after4/Mustache-Highlighting
