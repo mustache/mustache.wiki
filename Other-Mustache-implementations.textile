@@ -21,3 +21,4 @@ Other Mustache implementations:
 * "clostache":https://github.com/fhd/clostache (Clojure)
 * "mustache":https://github.com/vspy/mustache (Fantom)
 * "Milk":https://github.com/pvande/Milk (CoffeeScript / Javascript)
+* "mustache4d":https://github.com/repeatedly/mustache4d (D)
