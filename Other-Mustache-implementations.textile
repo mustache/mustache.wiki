@@ -18,7 +18,7 @@ Other Mustache implementations:
 * "mustache.as":https://github.com/hyakugei/mustache.as (ActionScript)
 * "Mustache.cfc":https://github.com/pmcelhaney/Mustache.cfc (ColdFusion)
 * "Scalata":https://github.com/scalate/scalate (Scala)
-* "scala-mustache": https://github.com/vspy/scala-mustache (Scala)
+* "scala-mustache":https://github.com/vspy/scala-mustache (Scala)
 * "clostache":https://github.com/fhd/clostache (Clojure)
 * "mustache":https://github.com/vspy/mustache (Fantom)
 * "Milk":https://github.com/pvande/Milk (CoffeeScript)
