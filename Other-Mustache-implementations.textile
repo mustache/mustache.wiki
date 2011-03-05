@@ -12,7 +12,6 @@ Other Mustache implementations:
 * "plustache":https://github.com/mrtazz/plustache (C++)
 * "mustache.go":https://github.com/hoisie/mustache.go/ (Go)
 *  "Hige":https://github.com/nrk/hige (Lua)
-* "mojo":https://github.com/visionmedia/mojo (JavaScript)
 * "Mu":https://github.com/raycmorgan/Mu (node.js)
 * "Mustang":https://github.com/joshthecoder/mustang (ooc)
 * "mustache.as":https://github.com/hyakugei/mustache.as (ActionScript)
@@ -23,3 +22,4 @@ Other Mustache implementations:
 * "mustache":https://github.com/vspy/mustache (Fantom)
 * "Milk":https://github.com/pvande/Milk (CoffeeScript)
 * "mustache4d":https://github.com/repeatedly/mustache4d (D)
+* "mustache.xq":https://github.com/dscape/mustache.xq (XQuery)
