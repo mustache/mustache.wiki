@@ -25,3 +25,4 @@ Other Mustache implementations:
 * "mustache.xq":https://github.com/dscape/mustache.xq (XQuery)
 * "Hastache":https://github.com/lymar/hastache (Haskell)
 * "Temple-Mustache":https://github.com/minad/temple-mustache (Ruby, Temple example library)
+* "Whisker":https://github.com/edwindj/whisker (R programming language)
