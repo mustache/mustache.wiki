@@ -15,7 +15,7 @@ Other Mustache implementations:
 * "Mu":https://github.com/raycmorgan/Mu (node.js)
 * "Mustang":https://github.com/joshthecoder/mustang (ooc)
 * "mustache.as":https://github.com/hyakugei/mustache.as (ActionScript)
-* "Mustache.cfc":https://github.com/pmcelhaney/Mustache.cfc (ColdFusion)
+* "Mustache.cfc":https://github.com/rip747/Mustache.cfc (ColdFusion)
 * "Scalata":https://github.com/scalate/scalate (Scala)
 * "scala-mustache":https://github.com/vspy/scala-mustache (Scala)
 * "clostache":https://github.com/fhd/clostache (Clojure)
