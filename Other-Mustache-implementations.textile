@@ -27,3 +27,4 @@ Other Mustache implementations:
 * "Hastache":https://github.com/lymar/hastache (Haskell)
 * "Temple-Mustache":https://github.com/minad/temple-mustache (Ruby, Temple example library)
 * "Whisker":https://github.com/edwindj/whisker (R programming language)
+* "mustache-c":https://github.com/x86-64/mustache-c (C )
