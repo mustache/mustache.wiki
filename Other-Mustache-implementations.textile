@@ -28,3 +28,4 @@ Other Mustache implementations:
 * "Temple-Mustache":https://github.com/minad/temple-mustache (Ruby, Temple example library)
 * "Whisker":https://github.com/edwindj/whisker (R programming language)
 * "mustache-c":https://github.com/x86-64/mustache-c (C )
+* "cl-mustache":https://github.com/kanru/cl-mustache (Common Lisp)
