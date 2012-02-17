@@ -29,3 +29,4 @@ Other Mustache implementations:
 * "Whisker":https://github.com/edwindj/whisker (R programming language)
 * "mustache-c":https://github.com/x86-64/mustache-c (C )
 * "cl-mustache":https://github.com/kanru/cl-mustache (Common Lisp)
+* "vmustache":https://github.com/tobyS/vmustache (VIMScript)
