@@ -21,6 +21,7 @@ Other Mustache implementations:
 * "Scalata":https://github.com/scalate/scalate (Scala)
 * "scala-mustache":https://github.com/vspy/scala-mustache (Scala)
 * "clostache":https://github.com/fhd/clostache (Clojure)
+* "Stencil":https://github.com/davidsantiago/stencil (Clojure)
 * "mustache":https://github.com/vspy/mustache (Fantom)
 * "Milk":https://github.com/pvande/Milk (CoffeeScript)
 * "mustache4d":https://github.com/repeatedly/mustache4d (D)
