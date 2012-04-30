@@ -33,3 +33,4 @@ Other Mustache implementations:
 * "cl-mustache":https://github.com/kanru/cl-mustache (Common Lisp)
 * "vmustache":https://github.com/tobyS/vmustache (VIMScript)
 * "Stache":https://github.com/hyperturtle/Stache (Python)
+* "Template":https://github.com/HenrikBechmann/Template
