@@ -5,7 +5,7 @@ Other Mustache implementations:
 * "mustachejs":https://github.com/dschnare/mustachejs (JavaScript) _No regular expressions, supports lambdas_
 * "Pystache":https://github.com/defunkt/pystache (Python)
 * "mustache.erl":https://github.com/mojombo/mustache.erl (Erlang)
-* "elk.erl":https://github.com/vladimir-vg/elk.erl (Erlang)
+* "elk.erl":https://github.com/vladimir-vg/elk.erl (Erlang) _No delimeters and lambdas, everything else is ok_
 * "mustache.php":https://github.com/bobthecow/mustache.php (PHP)
 * "Template::Mustache":https://github.com/pvande/Template-Mustache (Perl)
 * "GRMustache":https://github.com/groue/GRMustache (Objective-C)
