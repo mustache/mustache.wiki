@@ -37,4 +37,4 @@ Other Mustache implementations:
 * "Stache":https://github.com/hyperturtle/Stache (Python)
 * "Template":https://github.com/HenrikBechmann/Template (PHP)
 * "php-mustache":https://github.com/jbboehr/php-mustache (PHP/C++) _No lambdas or whitespace rules_
-* "mustache4dart":github.com/valotas/mustache4dart (Dart)
+* "mustache4dart":https://github.com/valotas/mustache4dart (Dart)
