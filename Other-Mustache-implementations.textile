@@ -3,6 +3,7 @@ Other Mustache implementations:
 * "mustache.asp":https://github.com/nagaozen/asp-xtreme-evolution/blob/master/lib/axe/classes/Parsers/mustache.asp (ASP)
 * "mustache.js":https://github.com/janl/mustache.js (JavaScript)
 * "mustachejs":https://github.com/dschnare/mustachejs (JavaScript) _No regular expressions, supports lambdas_
+* "LT":https://github.com/rhyzx/lt (Javascript) Small & Fast, for the purpose of learning.
 * "Pystache":https://github.com/defunkt/pystache (Python)
 * "mustache.erl":https://github.com/mojombo/mustache.erl (Erlang)
 * "elk.erl":https://github.com/vladimir-vg/elk.erl (Erlang) _No delimeters and lambdas, everything else is ok_
