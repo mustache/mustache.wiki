@@ -4,3 +4,4 @@
 * "Coda and SubEthaEdit":http://github.com/bobthecow/Mustache.mode
 * "Kate":http://github.com/20after4/Mustache-Highlighting
 * "Espresso":http://github.com/hawx/Mustache.sugar
+* "PHPStorm/WebStorm": https://github.com/dmarcotte/idea-handlebars
