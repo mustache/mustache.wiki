@@ -19,7 +19,7 @@ Other Mustache implementations:
 * "Hige":https://github.com/nrk/hige (Lua)
 * "Mu":https://github.com/raycmorgan/Mu (node.js)
 * "Mustang":https://github.com/joshthecoder/mustang (ooc)
-* "mustache.as":https://github.com/hyakugei/mustache.as (ActionScript)
+* "mustache.as":https://github.com/theDustRoom/mustache.as (ActionScript 3.0)
 * "Mustache.cfc":https://github.com/rip747/Mustache.cfc (ColdFusion)
 * "Scalata":https://github.com/scalate/scalate (Scala)
 * "scala-mustache":https://github.com/vspy/scala-mustache (Scala)
