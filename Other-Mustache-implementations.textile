@@ -40,3 +40,4 @@ Other Mustache implementations:
 * "php-mustache":https://github.com/jbboehr/php-mustache (PHP/C++) _No lambdas or whitespace rules_
 * "mustache4dart":https://github.com/valotas/mustache4dart (Dart)
 * "Trimou":https://github.com/trimou/trimou (Java) _CDI, Servlet and PrettyTime extensions_
+* "Mustache.hx":https://github.com/TomahawX/Mustache.hx (Haxe)
