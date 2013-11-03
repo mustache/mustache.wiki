@@ -41,4 +41,4 @@ Other Mustache implementations:
 * "mustache4dart":https://github.com/valotas/mustache4dart (Dart)
 * "Trimou":https://github.com/trimou/trimou (Java) _CDI, Servlet and PrettyTime extensions_
 * "Mustache.hx":https://github.com/TomahawX/Mustache.hx (Haxe)
-* "hogan.js": https://github.com/twitter/hogan.js (JavaScript)
+* "hogan.js":https://github.com/twitter/hogan.js (JavaScript)
