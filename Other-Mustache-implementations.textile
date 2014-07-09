@@ -11,6 +11,8 @@ Other Mustache implementations:
 * "Template::Mustache":https://github.com/pvande/Template-Mustache (Perl)
 * "GRMustache":https://github.com/groue/GRMustache (Objective-C)
 * "mustache.java":https://github.com/spullara/mustache.java (Java)
+* "jmustache":https://github.com/samskivert/jmustache (Java)
+* "Trimou":https://github.com/trimou/trimou (Java) _CDI, Servlet and PrettyTime extensions_
 * "Nustache":https://github.com/jdiamond/Nustache (.NET)
 * "jmustache":https://github.com/samskivert/jmustache (Android)
 * "plustache":https://github.com/mrtazz/plustache (C++)
@@ -39,6 +41,5 @@ Other Mustache implementations:
 * "Template":https://github.com/HenrikBechmann/Template (PHP)
 * "php-mustache":https://github.com/jbboehr/php-mustache (PHP/C++) _No lambdas or whitespace rules_
 * "mustache4dart":https://github.com/valotas/mustache4dart (Dart)
-* "Trimou":https://github.com/trimou/trimou (Java) _CDI, Servlet and PrettyTime extensions_
 * "Mustache.hx":https://github.com/TomahawX/Mustache.hx (Haxe)
 * "hogan.js":https://github.com/twitter/hogan.js (JavaScript)
