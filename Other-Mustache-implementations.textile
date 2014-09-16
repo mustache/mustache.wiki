@@ -43,3 +43,4 @@ Other Mustache implementations:
 * "mustache4dart":https://github.com/valotas/mustache4dart (Dart)
 * "Mustache.hx":https://github.com/TomahawX/Mustache.hx (Haxe)
 * "hogan.js":https://github.com/twitter/hogan.js (JavaScript)
+* "mustache.tcl":https://github.com/ianka/mustache.tcl (Tcl)
