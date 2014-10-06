@@ -1,5 +1,3 @@
-Other Mustache implementations:
-
 #### ActionScript
 
   * [mustache.as](https://github.com/scriptwerx/mustache.as) (ActionScript 3.0)
