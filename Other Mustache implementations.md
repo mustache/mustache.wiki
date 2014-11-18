@@ -129,6 +129,7 @@
 
   * [Pystache](https://github.com/defunkt/pystache)
   * [Stache](https://github.com/hyperturtle/Stache)
+  * [chevron](https://github.com/noahmorrison/chevron)
 
 
 #### Ruby
