@@ -68,6 +68,7 @@
 #### Haskell
 
   * [Hastache](https://github.com/lymar/hastache)
+  * [mustache-haskell](https://github.com/danchoi/mustache-haskell)
 
 
 #### Haxe
