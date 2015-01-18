@@ -103,6 +103,9 @@
 
   * [Nustache](https://github.com/jdiamond/Nustache)
 
+#### OCaml
+
+  * [ocaml-mustache](https://github.com/rgrinberg/ocaml-mustache)
 
 #### Objective-C
 
