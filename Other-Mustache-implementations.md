@@ -8,6 +8,11 @@
   * [mustache.asp](https://github.com/nagaozen/asp-xtreme-evolution/blob/master/lib/axe/classes/Parsers/mustache.asp)
 
 
+#### Bash
+
+  * [mo](https://github.com/tests-always-included/mo) (No delimiters, whitespace rules, HTML encoding, no r objects)
+
+
 #### C
 
   * [mustache-c](https://github.com/x86-64/mustache-c)
