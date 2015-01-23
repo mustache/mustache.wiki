@@ -10,7 +10,7 @@
 
 #### Bash
 
-  * [mo](https://github.com/tests-always-included/mo) (No delimiters, whitespace rules, HTML encoding, no r objects)
+  * [mo](https://github.com/tests-always-included/mo) (No delimiters, whitespace rules, HTML encoding, nor objects)
 
 
 #### C
