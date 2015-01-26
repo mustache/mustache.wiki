@@ -10,7 +10,7 @@
 
 #### Bash
 
-  * [mo](https://github.com/tests-always-included/mo) (No delimiters, HTML encoding, nor objects)
+  * [mo](https://github.com/tests-always-included/mo) _No delimiters, HTML encoding, nor objects_
 
 
 #### C
@@ -57,7 +57,7 @@
 #### Erlang
 
   * [mustache.erl](https://github.com/mojombo/mustache.erl)
-  * [elk.erl](https://github.com/vladimir-vg/elk.erl) _No delimeters and lambdas, everything else is ok_
+  * [elk.erl](https://github.com/vladimir-vg/elk.erl) _No delimiters and lambdas, everything else is ok_
 
 
 #### Fantom
