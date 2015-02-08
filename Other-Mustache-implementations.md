@@ -158,6 +158,11 @@
   * [scala-mustache](https://github.com/vspy/scala-mustache)
 
 
+#### Swift
+
+  * [GRMustache.swift](https://github.com/groue/GRMustache.swift)
+
+
 #### Tcl
 
   * [mustache.tcl](https://github.com/ianka/mustache.tcl)
