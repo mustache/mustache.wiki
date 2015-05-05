@@ -21,6 +21,7 @@
 #### C++
 
   * [plustache](https://github.com/mrtazz/plustache)
+  * [mstch](https://github.com/no1msd/mstch)
 
 
 #### Clojure
