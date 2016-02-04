@@ -132,7 +132,7 @@
 
   * [mustache.php](https://github.com/bobthecow/mustache.php)
   * [Template](https://github.com/HenrikBechmann/Template)
-  * [php-mustache](https://github.com/jbboehr/php-mustache) (PHP/C++) _No lambdas or whitespace rules_
+  * [php-mustache](https://github.com/jbboehr/php-mustache) (PHP/C++) _No whitespace rules_
 
 
 #### Python
