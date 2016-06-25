@@ -20,6 +20,7 @@
 
 #### C++
 
+  * [bustache](https://github.com/jamboree/bustache) (C++14)
   * [plustache](https://github.com/mrtazz/plustache)
   * [mstch](https://github.com/no1msd/mstch)
   * [mustache](https://github.com/kainjow/Mustache)
