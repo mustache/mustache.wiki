@@ -164,7 +164,7 @@
 #### Swift
 
   * [GRMustache.swift](https://github.com/groue/GRMustache.swift)
-  * [MuttonChop](https://github.com/Danappelxx/MuttonChop) _Compiled ahead of time (speedy), Template Inheritance, No Recursion_
+  * [MuttonChop](https://github.com/Danappelxx/MuttonChop) _Compiled ahead of time (speedy), Template Inheritance_
 
 
 #### Tcl
