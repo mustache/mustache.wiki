@@ -105,6 +105,7 @@
 
   * [lustache](https://github.com/Olivine-Labs/lustache)
   * [Hige](https://github.com/nrk/hige)
+  * [mustache](https://luapower.com/mustache)
 
 
 #### .NET
