@@ -15,7 +15,7 @@
 
 #### C
 
-  * [magnum](https://github.com/fletcher/magnum)
+  * [magnum](https://github.com/fletcher/magnum) _No lambdas_
   * [mustache-c](https://github.com/x86-64/mustache-c)
   * [lwan-mustache-c](https://github.com/adam-hanna/lwan-mustache-c/)
 
