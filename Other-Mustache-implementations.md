@@ -15,8 +15,10 @@
 
 #### C
 
+  * [magnum](https://github.com/fletcher/magnum)
   * [mustache-c](https://github.com/x86-64/mustache-c)
   * [lwan-mustache-c](https://github.com/adam-hanna/lwan-mustache-c/)
+
 
 #### C++
 
