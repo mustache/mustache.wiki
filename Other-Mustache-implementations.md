@@ -72,7 +72,8 @@
 
 #### Go
 
-  * [mustache.go](https://github.com/hoisie/mustache.go/)
+  * [mustache](https://github.com/hoisie/mustache)
+    * [mustache](https://github.com/cbroglie/mustache) _Maintained fork of the above_
 
 
 #### Haskell
